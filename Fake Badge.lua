@@ -1,5 +1,5 @@
-local player = game.Players.LocalPlayer
 local badgeId = ...
+local player = game.Players.LocalPlayer
 local developerName = game:GetService("Players"):GetNameFromUserIdAsync(game.CreatorId)
 local badgeInfo = game:GetService("BadgeService"):GetBadgeInfoAsync(game.CreatorId, badgeId)
 game:GetService("StarterGui"):SetCore("SendNotification", {
